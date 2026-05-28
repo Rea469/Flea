@@ -1,0 +1,48 @@
+
+.logo{ 
+    max-width: 100px; 
+    max-height: 100px; 
+    margin-right: 20px; 
+    margin-left: 20px; 
+    border-radius: 50%;
+    text-decoration: none;
+
+}
+
+.admin_image { 
+    width: 100px; 
+    object-fit: contain;
+}
+
+html, body { 
+    height: 100%;
+    margin: 0; 
+    display: flex;
+    flex-direction: column;
+}
+
+content-wrapper { 
+    flex:1; 
+}
+
+container-fluid { 
+    margin-top: auto;
+}
+
+.cartImage { 
+    width: 50px; 
+    height: 50px; 
+    object-fit: cover; 
+    border-radius: 50%;
+}
+
+.col-md-4.mb-2 {
+    opacity: 0;
+    transform: translateY(50px); 
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.col-md-4.slide-in { 
+    opacity: 1 !important; 
+    transform: translateY(0);
+}
